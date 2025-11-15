@@ -1,0 +1,16 @@
+{
+  "name": "automania-jarvis",
+  "version": "1.0.0",
+  "description": "Painel AutomaniaJarvis rodando em Node na Railway",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Automania",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

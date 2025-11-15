@@ -1,0 +1,21 @@
+﻿services:
+  redis:
+    image: redis:7-alpine
+    container_name: redis-automania
+    command: ["redis-server","--appendonly","yes","--requirepass","${REDIS_PASSWORD}"]
+    restart: unless-stopped
+    ports: ["6379:6379"]
+    volumes: ["./.data/redis:/data"]
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: automania-app
+    env_file: [.env]
+    environment:
+      REDIS_URL: "redis://default:${REDIS_PASSWORD}@redis:6379"
+      PORT: "3030"
+    depends_on: [redis]
+    restart: unless-stopped
+    ports: ["3030:3030"]

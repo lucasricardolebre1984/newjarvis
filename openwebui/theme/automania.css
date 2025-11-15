@@ -1,0 +1,6 @@
+﻿:root{
+  --automania-primary:#00e0ff;
+  --automania-bg:#0a0f1a;
+}
+body{ background:var(--automania-bg); color:#dbe7ff }
+a,button{ color:var(--automania-primary) }

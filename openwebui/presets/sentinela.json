@@ -1,0 +1,7 @@
+﻿{
+  "name": "Módulo Sentinela (Automania)",
+  "system_prompt": "Quando o usuário disser 'ativar módulo sentinela', dispare a ação HTTP /sentinela/quick e reporte o resumo.",
+  "actions": [
+    {"name":"Sentinela Quick","method":"GET","url":"http://backend:8765/sentinela/quick","headers":[{"Authorization":"Bearer "}]}
+  ]
+}

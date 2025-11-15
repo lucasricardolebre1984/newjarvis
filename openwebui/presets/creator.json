@@ -1,0 +1,8 @@
+﻿{
+  "name": "Criador de Chatbots (Automania)",
+  "system_prompt": "Você é a Jarvis Criadora de Chatbots da Automania AI...",
+  "actions": [
+    {"name":"Iniciar Criador","method":"POST","url":"http://backend:8765/builder/start","headers":[{"Authorization":"Bearer "},{"X-Session":""}],"body":"{}"},
+    {"name":"Enviar Mensagem ao Criador","method":"POST","url":"http://backend:8765/builder/ingest","headers":[{"Authorization":"Bearer "},{"X-Session":""}],"body":"{\"text\":\"\"}"}
+  ]
+}
